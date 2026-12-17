@@ -9,7 +9,7 @@ image: "/assets/images/projects/gsoc2025/vlc_gsoc.jpg"
 mentors: "**Mentors**: Felix Paul Kühne, Diogo Simao Marques"
 
 # Overview section
-overview: "From May to August 2025, I participated in Google Summer of Code (GSoC) with VideoLAN, one of the most impactful open-source multimedia organizations. Under the exceptional mentorship of Felix Paul Kühne and Diogo Simao Marques, I focused on enhancing the user interface and core functionality of the VLC iOS application, with the goal of improving user experience and introducing innovative features for mobile media consumption."
+overview: "From May to September 2025, I participated in Google Summer of Code (GSoC) with VideoLAN, one of the most impactful open-source multimedia organizations. Under the exceptional mentorship of Felix Paul Kühne and Diogo Simao Marques, I focused on enhancing the user interface and core functionality of the VLC iOS application, with the goal of improving user experience and introducing innovative features for mobile media consumption."
 
 # Achievements section
 achievements: "Throughout the summer, I successfully implemented multiple features that directly impact millions of VLC iOS users worldwide. Here's a comprehensive overview of my contributions:"
